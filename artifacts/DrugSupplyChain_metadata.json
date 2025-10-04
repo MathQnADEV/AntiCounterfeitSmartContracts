@@ -1,0 +1,432 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "namaObat",
+						"type": "string"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "olehPabrik",
+						"type": "address"
+					}
+				],
+				"name": "ObatDitambahkan",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "alamat",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "enum DrugSupplyChain.Role",
+						"name": "peran",
+						"type": "uint8"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					}
+				],
+				"name": "PesertaTerdaftar",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "enum DrugSupplyChain.Status",
+						"name": "statusBaru",
+						"type": "uint8"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "oleh",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "keterangan",
+						"type": "string"
+					}
+				],
+				"name": "StatusDiubah",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_alamat",
+						"type": "address"
+					},
+					{
+						"internalType": "enum DrugSupplyChain.Role",
+						"name": "_role",
+						"type": "uint8"
+					},
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					}
+				],
+				"name": "daftarPeserta",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "dataObat",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "namaObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "pabrik",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "tanggalProduksi",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "tanggalKadaluarsa",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nomorBatch",
+						"type": "string"
+					},
+					{
+						"internalType": "enum DrugSupplyChain.Status",
+						"name": "status",
+						"type": "uint8"
+					},
+					{
+						"internalType": "address",
+						"name": "pemilikSaatIni",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					}
+				],
+				"name": "jualObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					}
+				],
+				"name": "lihatRiwayatObat",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "string",
+								"name": "idObat",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "namaObat",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "pabrik",
+								"type": "string"
+							},
+							{
+								"internalType": "uint256",
+								"name": "tanggalProduksi",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "tanggalKadaluarsa",
+								"type": "uint256"
+							},
+							{
+								"internalType": "string",
+								"name": "nomorBatch",
+								"type": "string"
+							},
+							{
+								"internalType": "enum DrugSupplyChain.Status",
+								"name": "status",
+								"type": "uint8"
+							},
+							{
+								"internalType": "address",
+								"name": "pemilikSaatIni",
+								"type": "address"
+							},
+							{
+								"components": [
+									{
+										"internalType": "address",
+										"name": "lokasi",
+										"type": "address"
+									},
+									{
+										"internalType": "uint256",
+										"name": "timestamp",
+										"type": "uint256"
+									},
+									{
+										"internalType": "string",
+										"name": "keterangan",
+										"type": "string"
+									}
+								],
+								"internalType": "struct DrugSupplyChain.Riwayat[]",
+								"name": "riwayatPerjalanan",
+								"type": "tuple[]"
+							}
+						],
+						"internalType": "struct DrugSupplyChain.Obat",
+						"name": "",
+						"type": "tuple"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "namaPeserta",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "peserta",
+				"outputs": [
+					{
+						"internalType": "enum DrugSupplyChain.Role",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "_alamatPemilikBaru",
+						"type": "address"
+					}
+				],
+				"name": "pindahObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_namaObat",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_tanggalKadaluarsa",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_nomorBatch",
+						"type": "string"
+					}
+				],
+				"name": "tambahObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"details": "Kontrak tunggal untuk melacak perjalanan obat dari pabrik ke konsumen. ID unik untuk setiap obat HARUS berupa UUID (v4) yang di-generate di frontend untuk memastikan keamanan dan mencegah prediksi ID. Nama pabrik diambil otomatis dari data pendaftaran peserta. Kontrak ini cocok untuk satu perusahaan atau satu rantai pasokan tunggal.",
+			"kind": "dev",
+			"methods": {
+				"daftarPeserta(address,uint8,string)": {
+					"details": "Owner (admin) mendaftarkan peserta baru (pabrik, distributor, apotek)."
+				},
+				"jualObat(string)": {
+					"details": "Apotek menjual obat ke konsumen.",
+					"params": {
+						"_idObat": "ID unik obat (UUID)."
+					}
+				},
+				"lihatRiwayatObat(string)": {
+					"details": "Fungsi publik untuk siapa saja melihat riwayat lengkap obat.",
+					"params": {
+						"_idObat": "ID unik obat (UUID) yang akan dicek."
+					}
+				},
+				"pindahObat(string,address)": {
+					"details": "Pabrik atau Distributor memindahkan obat ke pihak berikutnya.",
+					"params": {
+						"_idObat": "ID unik obat (UUID)."
+					}
+				},
+				"tambahObat(string,string,uint256,string)": {
+					"details": "Pabrik menambahkan data obat baru ke blockchain. Nama pabrik diambil otomatis dari data pendaftaran peserta.",
+					"params": {
+						"_idObat": "ID unik obat, HARUS berupa UUID v4 yang di-generate di frontend."
+					}
+				}
+			},
+			"title": "SupplyChainObat",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"DrugSupplyChain.sol": "DrugSupplyChain"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"DrugSupplyChain.sol": {
+			"keccak256": "0x7e3472429299f321c28bf01888003a14b1dec504bb2ce2aaa9d4227ccc6ac2d7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://9caa34826bbf6e5a513f622c781a8674b0f6e9d633ebf0d333b13f7e537fdedf",
+				"dweb:/ipfs/QmZMnT8D6kR2Twebe2qNxKf24v6rC3rsbRH5q9abrLyqyQ"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,410 @@
+{
+	"compiler": {
+		"version": "0.8.20+commit.a1b79de6"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_initialOwner",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "namaObat",
+						"type": "string"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "olehPabrik",
+						"type": "address"
+					}
+				],
+				"name": "ObatDitambahkan",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "alamat",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "enum SupplyChainObat.Role",
+						"name": "peran",
+						"type": "uint8"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					}
+				],
+				"name": "PesertaTerdaftar",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "enum SupplyChainObat.Status",
+						"name": "statusBaru",
+						"type": "uint8"
+					},
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "oleh",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "keterangan",
+						"type": "string"
+					}
+				],
+				"name": "StatusDiubah",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_alamat",
+						"type": "address"
+					},
+					{
+						"internalType": "enum SupplyChainObat.Role",
+						"name": "_role",
+						"type": "uint8"
+					},
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					}
+				],
+				"name": "daftarPeserta",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "dataObat",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "namaObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "pabrik",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "tanggalProduksi",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "tanggalKadaluarsa",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nomorBatch",
+						"type": "string"
+					},
+					{
+						"internalType": "enum SupplyChainObat.Status",
+						"name": "status",
+						"type": "uint8"
+					},
+					{
+						"internalType": "address",
+						"name": "pemilikSaatIni",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					}
+				],
+				"name": "jualObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					}
+				],
+				"name": "lihatRiwayatObat",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "string",
+								"name": "idObat",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "namaObat",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "pabrik",
+								"type": "string"
+							},
+							{
+								"internalType": "uint256",
+								"name": "tanggalProduksi",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "tanggalKadaluarsa",
+								"type": "uint256"
+							},
+							{
+								"internalType": "string",
+								"name": "nomorBatch",
+								"type": "string"
+							},
+							{
+								"internalType": "enum SupplyChainObat.Status",
+								"name": "status",
+								"type": "uint8"
+							},
+							{
+								"internalType": "address",
+								"name": "pemilikSaatIni",
+								"type": "address"
+							},
+							{
+								"components": [
+									{
+										"internalType": "address",
+										"name": "lokasi",
+										"type": "address"
+									},
+									{
+										"internalType": "uint256",
+										"name": "timestamp",
+										"type": "uint256"
+									},
+									{
+										"internalType": "string",
+										"name": "keterangan",
+										"type": "string"
+									}
+								],
+								"internalType": "struct SupplyChainObat.Riwayat[]",
+								"name": "riwayatPerjalanan",
+								"type": "tuple[]"
+							}
+						],
+						"internalType": "struct SupplyChainObat.Obat",
+						"name": "",
+						"type": "tuple"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "namaPeserta",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "peserta",
+				"outputs": [
+					{
+						"internalType": "enum SupplyChainObat.Role",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "_alamatPemilikBaru",
+						"type": "address"
+					}
+				],
+				"name": "pindahObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_idObat",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_namaObat",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_tanggalKadaluarsa",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_nomorBatch",
+						"type": "string"
+					}
+				],
+				"name": "tambahObat",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"details": "Kontrak untuk melacak perjalanan obat dari pabrik ke konsumen. Kontrak ini dibuat oleh SupplyChainFactory.",
+			"kind": "dev",
+			"methods": {},
+			"title": "SupplyChainObat",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"SupplyChainObatAll.sol": "SupplyChainObat"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"SupplyChainObatAll.sol": {
+			"keccak256": "0x8f325563355b699e528ac3bc7fde32f6526d2280fd02a4630296b2d0d7526aad",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://dc8f74d306e18a63c0817f6ca513ab674449ae77db597685f83f7040bccd87ea",
+				"dweb:/ipfs/QmWDhRRYSHZpDYwrijZ6f3BRy88AZijqs969pexWBnzAFw"
+			]
+		}
+	},
+	"version": 1
+}
